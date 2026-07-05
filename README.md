@@ -188,7 +188,7 @@ and establishes the research baseline for the full doctoral study.
 
 ## Author
 Moses | MO_Equity Fund | NGX AMEBO Research
-NYSC Corps Member - KPMG Deal Advisory, Lagos, Nigeria
+Audit Intern - KPMG, Nigeria
 ACA Candidate (ICAN) | FinTree Co-Founder
 Valedictorian, University of Calabar (First Class, Accounting)
 
